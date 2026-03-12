@@ -1,0 +1,13 @@
+{
+  "sections": {
+    "main": {
+      "type": "noon-homepage",
+      "settings": {
+        "brand_label": "inkbyte"
+      }
+    }
+  },
+  "order": [
+    "main"
+  ]
+}
