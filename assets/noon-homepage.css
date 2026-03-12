@@ -1,0 +1,196 @@
+.noon-homepage {
+  background: #f7f9fc;
+  color: #212529;
+  font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+.noon-top-strip {
+  background: #ffed00;
+  font-size: 1.4rem;
+}
+
+.noon-top-strip__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.8rem 0;
+  gap: 1.2rem;
+}
+
+.noon-top-strip a {
+  color: inherit;
+  font-weight: 700;
+}
+
+.noon-header {
+  display: grid;
+  grid-template-columns: auto 1fr auto;
+  gap: 1.6rem;
+  align-items: center;
+  padding-top: 1.6rem;
+  padding-bottom: 1.6rem;
+}
+
+.noon-logo {
+  font-size: 2.8rem;
+  font-weight: 800;
+  text-transform: lowercase;
+  color: #3866df;
+  text-decoration: none;
+}
+
+.noon-search {
+  display: flex;
+  background: #fff;
+  border: 1px solid #dde3ef;
+  border-radius: 0.8rem;
+  overflow: hidden;
+}
+
+.noon-search input {
+  flex: 1;
+  border: 0;
+  padding: 1rem 1.2rem;
+  font-size: 1.5rem;
+}
+
+.noon-search button {
+  border: 0;
+  background: #3866df;
+  color: #fff;
+  font-weight: 600;
+  padding: 0 1.4rem;
+}
+
+.noon-actions {
+  display: flex;
+  gap: 1.2rem;
+}
+
+.noon-actions a {
+  text-decoration: none;
+  color: #212529;
+  font-weight: 600;
+}
+
+.noon-categories {
+  background: #fff;
+  border-top: 1px solid #eceff5;
+  border-bottom: 1px solid #eceff5;
+}
+
+.noon-categories__inner {
+  display: flex;
+  gap: 1.6rem;
+  overflow-x: auto;
+  padding: 1rem 0;
+  scrollbar-width: thin;
+}
+
+.noon-categories__inner a {
+  white-space: nowrap;
+  color: #212529;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.noon-hero {
+  margin-top: 1.6rem;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.6rem;
+}
+
+.noon-hero__content,
+.noon-hero__media {
+  background: #fff;
+  border-radius: 1.2rem;
+  padding: 2.4rem;
+  border: 1px solid #e7ebf4;
+}
+
+.noon-hero__content .eyebrow {
+  font-size: 1.2rem;
+  letter-spacing: 0.03em;
+  color: #3866df;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.noon-hero__content h1 {
+  font-size: clamp(2.2rem, 3vw, 3.6rem);
+  margin: 0.6rem 0;
+}
+
+.noon-hero__content .button {
+  margin-top: 1.2rem;
+  display: inline-block;
+  background: #ffed00;
+  color: #212529;
+  text-decoration: none;
+  font-weight: 700;
+  border-radius: 999px;
+  padding: 0.9rem 1.6rem;
+}
+
+.noon-hero__media img {
+  width: 100%;
+  border-radius: 0.8rem;
+}
+
+.noon-deals {
+  margin-top: 1.6rem;
+  padding-bottom: 2rem;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.6rem;
+}
+
+.deal-card {
+  background: #fff;
+  border-radius: 1.2rem;
+  overflow: hidden;
+  border: 1px solid #e7ebf4;
+}
+
+.deal-card img {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.deal-card__text {
+  padding: 1.4rem;
+}
+
+.deal-card__text p {
+  color: #3866df;
+  font-size: 1.3rem;
+  margin: 0;
+  font-weight: 600;
+}
+
+.deal-card__text h3 {
+  margin: 0.5rem 0 0.8rem;
+  font-size: 1.8rem;
+}
+
+.deal-card__text a {
+  color: #212529;
+  font-weight: 700;
+}
+
+@media (max-width: 989px) {
+  .noon-header {
+    grid-template-columns: 1fr;
+  }
+
+  .noon-actions {
+    justify-content: flex-start;
+  }
+
+  .noon-hero,
+  .noon-deals {
+    grid-template-columns: 1fr;
+  }
+}
